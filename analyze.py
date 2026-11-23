@@ -38,3 +38,5 @@ for d in (2, 3):
     ax.legend()
     fig.savefig(out / f"projection-{d}.png")
     pd.DataFrame(coords).to_csv(out / f"embedding-{d}.csv", index=False)
+df.to_csv(out / "results.csv", index=False)
+plt.savefig(out / "chart.png", bbox_inches="tight")
